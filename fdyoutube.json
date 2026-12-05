@@ -3,8 +3,8 @@
   "force_update": false,
   "title": "FD YouTube V65 Update Available!",
   "message": "A new version of FD YouTube (V65) is ready.\n\nWhat's New in V65:\n• Live JSON-controlled ad video streaming\n• Upgraded modern dark update popup UI\n• Default Anti-Buffering Client (Android VR) enabled\n• MicroG warning popups completely removed\n• Clean UI, ad-free experience & improved stability",
-  "download_url": "https://github.com/fahadtech8/fahadtech8/releases/download/v65/FD_YouTube_v65.apk",
-  "update_url": "https://github.com/fahadtech8/fahadtech8/releases/download/v65/FD_YouTube_v65.apk",
+  "download_url": "https://github.com/fahadtech8/fd-releases/releases/download/v65/FD_YouTube_v65.apk",
+  "update_url": "https://github.com/fahadtech8/fd-releases/releases/download/v65/FD_YouTube_v65.apk",
   "btn_update_text": "Update Now",
   "btn_cancel_text": "Later",
   "video_ad": {
