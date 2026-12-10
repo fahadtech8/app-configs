@@ -1,9 +1,9 @@
 {
-  "version_name": "3.2.0",
+  "version_name": "3.2.1",
   "force_update": false,
-  "title": "Cinema VIP Update Available!",
-  "message": "A new version of Cinema VIP is available.\n\nWhat's New in this update:\n• High-speed streaming servers\n• Clean UI & Ad-free experience\n• Performance & stability boost",
-  "update_url": "https://thefahad.in",
+  "title": "Cinema VIP 3.2.1 Update Available!",
+  "message": "A new version of Cinema VIP (3.2.1) is ready.\n\nWhat's New in 3.2.1:\n• Background download support (Foreground Service + WakeLock)\n• Auto-saves downloaded videos to File Manager (Downloads/CinemaVIP)\n• High-speed streaming servers & stability boost",
+  "update_url": "https://github.com/fahadtech8/fd-releases/releases/download/cinema-v3.2.1/Cinema_VIP_3.2.1_Patched.apk",
   "btn_update_text": "Update Now",
   "btn_cancel_text": "Later",
   "promotion": {
