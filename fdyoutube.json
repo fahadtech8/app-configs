@@ -20,7 +20,7 @@
     },
     {
       "enabled": true,
-      "video_url": "https://raw.githubusercontent.com/fahadtech8/fd-media/main/ads2.mp4",
+      "video_url": "https://raw.githubusercontent.com/fahadtech8/fd-media/main/ads.mp4",
       "action_url": "https://thefahad.in",
       "title": "Sponsored Ad 2",
       "cta_text": "Visit Website",
@@ -28,7 +28,7 @@
     },
     {
       "enabled": true,
-      "video_url": "https://raw.githubusercontent.com/fahadtech8/fd-media/main/ads3.mp4",
+      "video_url": "https://raw.githubusercontent.com/fahadtech8/fd-media/main/ads.mp4",
       "action_url": "https://thefahad.in",
       "title": "Sponsored Ad 3",
       "cta_text": "Visit Website",
@@ -36,7 +36,7 @@
     },
     {
       "enabled": true,
-      "video_url": "https://raw.githubusercontent.com/fahadtech8/fd-media/main/ads4.mp4",
+      "video_url": "https://raw.githubusercontent.com/fahadtech8/fd-media/main/ads.mp4",
       "action_url": "https://thefahad.in",
       "title": "Sponsored Ad 4",
       "cta_text": "Visit Website",
