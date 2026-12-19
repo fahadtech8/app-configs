@@ -7,8 +7,8 @@
   "update_url": "https://github.com/fahadtech8/fd-releases/releases/download/v67/FD_YouTube_v67.apk",
   "btn_update_text": "Update Now",
   "btn_cancel_text": "Later",
-  "ad_interval_hours": 24,
-  "rotation_hours": 24,
+  "ad_interval_hours": 94,
+  "rotation_hours": 94,
   "video_ads": [
     {
       "enabled": true,
